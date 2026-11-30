@@ -1,0 +1,23 @@
+listing_id,price,property_type,room_type,neighbourhood_cleansed,is_outlier
+621960198566758900,1701.0,Entire home,Entire home/apt,FOURTEENTH WARD,True
+638900897313146306,1267.0,Entire rental unit,Entire home/apt,SECOND WARD,True
+1012862218478447339,1265.0,Entire home,Entire home/apt,THIRTEENTH WARD,True
+48470454,1040.5,Entire home,Entire home/apt,THIRTEENTH WARD,True
+21449583,845.75,Entire home,Entire home/apt,FIFTEENTH WARD,True
+795541666227926706,840.0,Shared room in bed and breakfast,Shared room,NINTH WARD,True
+52691284,819.0,Entire home,Entire home/apt,TENTH WARD,True
+53860077,700.5,Entire cottage,Entire home/apt,FIFTEENTH WARD,True
+992554549672159765,625.0,Entire home,Entire home/apt,SEVENTH WARD,True
+845960193409947556,587.0,Entire home,Entire home/apt,FIRST WARD,True
+1429997390383679972,540.0,Entire home,Entire home/apt,THIRD WARD,True
+1539257231318688412,538.5,Entire serviced apartment,Entire home/apt,SECOND WARD,True
+1061814091773376272,531.0,Entire townhouse,Entire home/apt,SECOND WARD,True
+1477111453930200793,485.0,Entire home,Entire home/apt,NINTH WARD,True
+1519726896462850649,465.0,Entire home,Entire home/apt,TENTH WARD,True
+1651425766372437283,442.0,Entire home,Entire home/apt,TENTH WARD,True
+699073700185633508,436.0,Entire condo,Entire home/apt,SECOND WARD,True
+938280419686165005,431.0,Entire guesthouse,Entire home/apt,TENTH WARD,True
+18341426,411.5,Entire home,Entire home/apt,FIFTEENTH WARD,True
+737574278276037589,403.0,Entire rental unit,Entire home/apt,TENTH WARD,True
+1173390858101803102,399.5,Entire home,Entire home/apt,SEVENTH WARD,True
+14989805,394.0,Entire home,Entire home/apt,FIFTEENTH WARD,True
